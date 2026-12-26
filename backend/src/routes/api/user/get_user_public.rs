@@ -65,7 +65,7 @@ pub async fn route(
             
             let reqwest_client = reqwest::Client::new();
             let response = reqwest_client.get(
-                format!("https://server.beezle.lol/status/{}", &body.handle)
+                format!("https://server.beezle.lol:9000/status/{}", &body.handle)
             )
             .header("Content-Type", "application/json")
             .header("Authorization", format!("{}", get_token(&req).unwrap()))
